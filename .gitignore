@@ -1,0 +1,17 @@
+.venv/
+.claude/
+__pycache__/
+*.pyc
+*.pyo
+.env
+data/
+.pytest_cache/
+.superpowers/
+.worktrees/
+*.egg-info/
+dist/
+build/
+.import_linter_cache/
+node_modules/
+.run/
+logs/
